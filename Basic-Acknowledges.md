@@ -1,5 +1,5 @@
 # About curl command
-The basic description is the followings.
+## The basic description is the followings.
 
 - curl is a tool for transferring data from or to a server.
 
